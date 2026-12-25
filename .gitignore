@@ -1,0 +1,9 @@
+*.exe
+*.zip
+*.log
+*.[dD][aA][tT]
+*.[mM][pP]4
+*.[mM][pP][gG]
+*.[mM][pP][eE][gG]
+Thumbs.db
+.DS_Store
